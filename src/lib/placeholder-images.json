@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "supervisor-ref",
+      "description": "Reference photo for supervisor face verification.",
+      "imageUrl": "https://images.unsplash.com/photo-1615538785945-6625ccdb4b25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwb3J0cmFpdCUyMHdvbWFufGVufDB8fHx8MTc2NzAyNzA0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait woman"
+    }
+  ]
+}
